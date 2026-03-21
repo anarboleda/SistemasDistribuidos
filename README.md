@@ -22,6 +22,16 @@ Si llegaste aquí por mi CV o perfil profesional, te cuento que este repo muestr
 
 Todo esto aplicado en talleres prácticos con Python y otras herramientas.
 
+
+### Contenido actual de la carpeta `Talleres/`
+
+| Nombre | Fecha de modificación | Tipo |
+|--------|---------------------- |------|
+| MatrixMultiplicationDistributed-Workshop 
+| ZeroMq-Workshop 
+| MPI&OpenMP-PerformanceStudy 
+Cada carpeta contiene el código fuente, scripts de ejecución y documentación correspondiente a cada taller.
+
 ## Ritmo del aprendizaje
 
 
@@ -38,7 +48,7 @@ Todo esto aplicado en talleres prácticos con Python y otras herramientas.
 
 
 ## ¿Cómo está organizado?
-
 ├── Talleres/ # Ejercicios prácticos de cada tema
 ├── Laboratorios/ # Guías y código de laboratorios
 ├── Proyecto/ # Proyecto final (por entregas)
+
